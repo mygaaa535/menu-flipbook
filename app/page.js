@@ -94,7 +94,7 @@ export default function Home() {
     >
       {/* Decorative top label */}
       <p className="text-orange-400/60 tracking-[0.4em] text-xs uppercase mb-6 font-light">
-        Манай Ресторан
+        Манай hha Ресторан
       </p>
 
       {menuItems.length > 0 ? (
